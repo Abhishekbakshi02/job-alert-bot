@@ -33,7 +33,7 @@ using Jinja2 templating with full character-escaping. Implemented
 persistent state tracking to prevent duplicate notifications and
 self-healing removal of dead company URLs. Parallelized company
 fetching for a ~7x speedup.
-Tech Stack: Python, GitHub Actions, Groq API,
+Tech Stack Used: Python, GitHub Actions, Groq API,
 Google Gemini API, LaTeX (XeLaTeX), Jinja2, Brevo API, Requests, JSON,
 REST APIs, ThreadPoolExecutor.
 
@@ -50,7 +50,7 @@ Integrated Faster-Whisper for local speech-to-text and open-source TTS for voice
 
 Created an evaluation framework with 250+ benchmark questions covering factual, multi-hop, table, chart/image, and unanswerable queries. Evaluated retrieval using Recall@5, Precision@5, MRR, and NDCG@5, and RAG quality using Faithfulness, Context Precision, Context Recall, Answer Relevancy, and Multimodal Faithfulness. Established targets of ≥90% Recall@5, ≥85% Context Precision, ≥85% Context Recall, ≥90% Faithfulness, ≥85% Answer Relevancy, <300 ms retrieval latency, and <3 s P95 end-to-end latency. Maintained the complete implementation, evaluation suite, automated tests, documentation, and reproducible setup in a public GitHub repository.
 
-Tech Stack: Python, FastAPI, LangChain, LangGraph, ChromaDB, PostgreSQL, BGE/Sentence Transformers, Cross-Encoder Reranker, Ollama, Open-Source LLMs/VLMs, Faster-Whisper, TTS, OCR, PyMuPDF, python-docx, Docker, Docker Compose, Git, GitHub, RAGAS, NumPy, Pandas.
+Tech Stack Used: Python, FastAPI, LangChain, LangGraph, ChromaDB, PostgreSQL, BGE/Sentence Transformers, Cross-Encoder Reranker, Ollama, Open-Source LLMs/VLMs, Faster-Whisper, TTS, OCR, PyMuPDF, python-docx, Docker, Docker Compose, Git, GitHub, RAGAS, NumPy, Pandas.
 
 ---
 
