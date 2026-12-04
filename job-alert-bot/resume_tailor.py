@@ -172,7 +172,7 @@ Suppose the project description mentions:
 
 The expected output would be:
 
-`"techStack": "Python, GitHub Actions, Groq, Gemini, Jinja2, LaTeX, Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday"`
+`"techStack Used:": "Python, GitHub Actions, Groq, Gemini, Jinja2, LaTeX, Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday"`
 
 Do not return an empty string simply because the knowledge base does not provide a dedicated technology list.
 
